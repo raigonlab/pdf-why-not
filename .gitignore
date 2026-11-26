@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+src-tauri/target/
+
+# Environment & secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.mobileprovision
+*.provisionprofile
+
+# User documents: never commit real PDFs or scans.
+# Test fixtures must be generated in tests or added explicitly under tests/fixtures/ after review.
+*.pdf
+!tests/fixtures/**/*.pdf
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Local Claude / tooling settings
+.claude/settings.local.json
+node_modules
