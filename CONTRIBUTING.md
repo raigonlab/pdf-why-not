@@ -22,12 +22,37 @@ Before opening a PR, run:
 npm run typecheck && npm run lint && npm run format:check && npm test
 ```
 
+## Commit messages
+
+Short, readable, in English, following [Conventional Commits](https://www.conventionalcommits.org/):
+
+```
+<type>(<optional area>): <what changed, in under ~60 characters>
+```
+
+| Type       | Use for                                             |
+| ---------- | --------------------------------------------------- |
+| `feat`     | A new feature (`feat(reader): add page thumbnails`) |
+| `fix`      | A bug fix (`fix(security): reject empty files`)     |
+| `docs`     | Documentation only                                  |
+| `test`     | Tests only                                          |
+| `refactor` | Code change that doesn't change behavior            |
+| `chore`    | Tooling, dependencies, config                       |
+| `ci`       | GitHub Actions                                      |
+
+One logical change per commit. If the _why_ isn't obvious, explain it in the commit body.
+
+## Development log
+
+Every task gets an entry in [docs/DEVLOG.md](docs/DEVLOG.md): what was done, what went wrong and how it was fixed. Keep it plain language. Mistakes are worth documenting.
+
 ## Pull requests
 
 - Keep PRs focused; one change per PR.
 - Add tests for logic, especially anything in `src/security/` or PDF processing.
 - Describe what changed and how you tested it.
 - Architectural changes: add a short decision record in `docs/adr/`.
+- Add a DEVLOG entry, and a CHANGELOG entry for user-visible changes.
 
 ## Licensing
 

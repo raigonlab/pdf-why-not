@@ -28,7 +28,7 @@ Most "free" PDF websites upload your documents to their servers, add watermarks,
 
 React · TypeScript (strict) · Vite · Tailwind CSS · [PDF.js](https://mozilla.github.io/pdf.js/) (rendering) · [pdf-lib](https://pdf-lib.js.org/) (manipulation) · Lucide icons · Vitest · ESLint · Prettier. Tauri is planned for desktop builds.
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how it fits together.
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how it fits together, and [docs/DEVLOG.md](docs/DEVLOG.md) for the story of how it was built (including the mistakes).
 
 ## Getting started
 
