@@ -21,7 +21,7 @@
     "audit": "npm audit --audit-level=high --omit=dev"
   },
   "dependencies": {
-    "lucide-react": "1.80.0",
+    "lucide-react": "1.88.0",
     "pdf-lib": "1.17.1",
     "pdfjs-dist": "6.5.438",
     "react": "19.3.1",
